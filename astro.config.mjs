@@ -23,7 +23,7 @@ export default defineConfig({
         context: "server",
         access: "public",
         optional: true,
-        default: "liquid/lfm-2.5-2.6b:free",
+        default: "nvidia/nemotron-3-ultra-550b-a55b:free",
       }),
     },
   },
